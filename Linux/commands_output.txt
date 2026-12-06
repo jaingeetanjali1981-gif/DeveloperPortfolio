@@ -1,6 +1,5 @@
-=== ls ===
-total 44
-drwxr-x--- 4 prachi prachi 4096 Dec  6 14:54 .
+total 48
+drwxr-x--- 5 prachi prachi 4096 Dec  6 15:54 .
 drwxr-xr-x 3 root   root   4096 Oct  6 10:11 ..
 -rw------- 1 prachi prachi  616 Dec  6 14:51 .bash_history
 -rw-r--r-- 1 prachi prachi  220 Oct  6 10:11 .bash_logout
@@ -10,38 +9,36 @@ drwx------ 2 prachi prachi 4096 Oct  6 10:11 .cache
 drwxr-xr-x 3 prachi prachi 4096 Oct  6 15:35 .local
 -rw-r--r-- 1 prachi prachi    0 Dec  6 14:47 .motd_shown
 -rw-r--r-- 1 prachi prachi  807 Oct  6 10:11 .profile
+drwx------ 2 prachi prachi 4096 Dec  6 16:29 .ssh
 -rw-r--r-- 1 prachi prachi  237 Oct  6 15:43 system_info
 -rw-r--r-- 1 prachi prachi    1 Oct  6 15:52 system_info.save
-=== ps ===
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.0  0.1 165848 11548 ?        Ss   14:47   0:00 /sbin/init
-root           2  0.0  0.0   3820  2520 hvc0     Sl+  14:47   0:00 /init
-root           3  0.0  0.0   3680  2224 hvc0     S+   14:47   0:00 init-watcher
-root           8  0.0  0.0   3836  2436 hvc0     Sl+  14:47   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          62  0.0  0.1  64232 14900 ?        S<s  14:47   0:00 /lib/systemd/systemd-journald
-root          87  0.0  0.0  22768  6204 ?        Ss   14:47   0:00 /lib/systemd/systemd-udevd
-systemd+      91  0.0  0.1  26212 14528 ?        Ss   14:47   0:00 /lib/systemd/systemd-resolved
-systemd+      92  0.0  0.0  89372  7588 ?        Ssl  14:47   0:00 /lib/systemd/systemd-timesyncd
-root         176  0.0  0.0   4316  2872 ?        Ss   14:47   0:00 /usr/sbin/cron -f -P
-=== df ===
+root           1  0.0  0.1 165848 11552 ?        Ss   15:54   0:01 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  15:54   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   15:54   0:00 init-watcher
+root           8  0.0  0.0   3836  2436 hvc0     Sl+  15:54   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          62  0.0  0.1  64232 14928 ?        S<s  15:54   0:00 /lib/systemd/systemd-journald
+root          87  0.0  0.0  22768  6204 ?        Ss   15:54   0:02 /lib/systemd/systemd-udevd
+systemd+      91  0.0  0.1  26212 14528 ?        Ss   15:54   0:00 /lib/systemd/systemd-resolved
+systemd+      92  0.0  0.0  89372  7588 ?        Ssl  15:54   0:00 /lib/systemd/systemd-timesyncd
+root         176  0.0  0.0   4316  2872 ?        Ss   15:54   0:00 /usr/sbin/cron -f -P
 Filesystem      Size  Used Avail Use% Mounted on
 none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
 /dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
 none            3.9G  4.0K  3.9G   1% /mnt/wsl
-drivers         134G   85G   49G  64% /usr/lib/wsl/drivers
-/dev/sdd       1007G  1.6G  955G   1% /
-none            3.9G   36K  3.9G   1% /mnt/wslg
+drivers         134G   86G   49G  64% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.0G  954G   1% /
+none            3.9G   88K  3.9G   1% /mnt/wslg
 none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
 rootfs          3.9G  3.4M  3.9G   1% /init
-none            3.9G  508K  3.9G   1% /run
+none            3.9G  516K  3.9G   1% /run
 none            3.9G     0  3.9G   0% /run/lock
 none            3.9G     0  3.9G   0% /run/shm
 none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
 none            3.9G   80K  3.9G   1% /mnt/wslg/doc
-C:\             134G   85G   49G  64% /mnt/c
+C:\             134G   86G   49G  64% /mnt/c
 D:\             342G   25G  318G   8% /mnt/d
 tmpfs           783M  8.0K  783M   1% /run/user/1000
-=== free ===
                total        used        free      shared  buff/cache   available
-Mem:           7.6Gi       370Mi       7.1Gi       4.0Mi       213Mi       7.1Gi
+Mem:           7.6Gi       394Mi       6.9Gi       4.0Mi       383Mi       7.1Gi
 Swap:          2.0Gi          0B       2.0Gi
