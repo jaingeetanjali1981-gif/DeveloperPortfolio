@@ -1,0 +1,13 @@
+==========================================
+Name: Prachi Jain | Roll No: N/A | Date: Sun Dec  6 18:37:51 IST 2026
+==========================================
+CPU Model: 11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz
+CPU Cores: 8
+Memory: Total: 7.6Gi, Used: 397Mi
+Top 3 Processes by CPU:
+    PID COMMAND         %CPU
+      1 systemd          0.0
+      2 init-systemd(Ub  0.0
+      3 init-watcher     0.0
+==========================================
+Report generated successfully
